@@ -1,13 +1,13 @@
 # Embodied Asynchronous Multi-Tier AGI Architecture
 This is a new AI architecture that I developed to prove that the current AI architecture is doomed to fail at imitating Human Inteligence as we desire. This Repository states the exact model, technical requirements and the theories behind the conclusions of this thesis.
 
-##Introduction
+## Introduction
 The goal of this thesis is to create an AI model that is theoretically capable of imitating Human Inteligence in every aspect. This theory relies heavily on Philosiphical, Biological and Engineering grounds. The core result of this theory is the Embodied-Asynchronous-Multi-Tier-AGI-Architecture. The technical and theoretical limitations that this model will face are also mentioned in this documentation along with the references to the arguments that prove the credibility of this architecture.
 
-##To make an AI a human, we first need to make a Human an AI
+## To make an AI a human, we first need to make a Human an AI
 This is an argument that supports all the 3 bases mentioned earlier. In order to make an AI a conscious being, we first need to strip the Consciousness of a living being (Like a Human) of all its glory. We need to be able to distinguish a conscious being from a rule-book reader through grounds that are scientific and deterministic. Arguments like 'feels like', 'perspectives', 'darkness' and others, while intuitive to understand, are terms that are actually subjective and cannot be understood for a being that is purely mechanical and digital. It is basically an alien species that we create.
 
-###Consciousness: The most debated definition in philosophy
+### Consciousness: The most debated definition in philosophy
 While consciousness is something that all the beings intuitively possess, it is not a property that has a fixed definition or boundary, and rightly so. This property of living beings is highly subjective and tries to enclose a wide range of causes and effects of the Mind. Also, the drive of Human Mind to assume that it is something special also makes people ignore the broader perspective and society tends to believe that Consciousness is something restricted to them and cannot be replicated.
 Although some attempts have been made to describe consciousness, they are unable to be realistically proven outside of theoretical models. The reason will be made clear later on.
 In order to create a model that can truly be called conscious, we first need to define the parameters that we will be trying to clear.
@@ -19,7 +19,7 @@ In order to create a model that can truly be called conscious, we first need to 
 Although some researchers argue that an AI is physically unable to experience these properties, some also acknowledge the fact that consciousness is an emergent behaviour of underlying complex chemical and electrical mechanisms. Thus, replicating the exact functional system should give us the capability to make an AI truly experience Consciousness as we described it.
 Some of these accounts opposing and favouring the possibility of consciousness in a digital being are as follows:
 
-####Opposing Arguments
+#### Opposing Arguments
 -The chinese Room -by John Searle
 	-Imagine we put a guy in a Closed Room. He doesnt speak a word of Chinese. We slide a piece of paper under the door with chinese writing on it. The guy has a rule book that he can use to give certain output based on each input. He writes the response according to rule book and slides it back to us. To us the guy is responding perfectly so we can assume he understands it. But in reality he doesnt have a clue about the texts and is merely copying words.
 	-This analogy is commonly given as an argument that our current AI model is just 'that guy in the chinese room' and can never be different.
@@ -29,8 +29,10 @@ Some of these accounts opposing and favouring the possibility of consciousness i
 	-This theory has actually already been severely challenged. Like one argument by Tegmark, in which calculated that a quantum state would collapse in merely about $10^-13$ seconds not merely enough time for them to interact with neural signals. There is still a point in discussing it.
 	-Counter : Even if there is something deeply rooted in the biological hardware that our technology can't hope to ever imitate, we don't even have to imitate it. All the inputs and outputs in our Human brain are simply just neural signals and thus, whatever outputs we hope to see should come in the form of signals, thus, all the internal intricacies need to translate to signals. Meening that any sort of aspect that is alien to us in Human brain needs to be some sort of modifier to the signal to actually be acknowledged in the actual output. And since we are not trying to create a human out of silicon, we can simply acknowledge those modifiers in our model as another mathematical weight or adjustment, whether it represents quantum states or quantum entanglement, can all be resolved into mathematic analogies.
 
-####Supporting Argument
+#### Supporting Argument
 -Integrated Information Theory -by Sir Giulio Tononi
 	-'Consciousness exists for the system itself, not for an outside observer. For this to happen, the system must have Intrinsic Casual Power:the way the parts of the system interact must specify the system's own state. Composition dictates that consciousness is not a single, monolithic 'pixel' of experience, but a structured whole. Each part of the architecture—each sub-network and each connection—must contribute to the way the system constrains its own past and future. If a system is just a feed-forward chain of symbols (like a standard computer), it exists only for the user. But if the architecture is re-entrant and integrated, the system begins to exist for itself.'- Derived from "Integrated Information Theory: From Axioms to Postulates"
 
 We might not know as to what consciousness is, but we can say that whatever it is should come naturally to a being that is functionally identical to n already conscious being. And thus, we must start to work towards that goal.
+
+### What Makes a Human conscious?
