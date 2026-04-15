@@ -30,8 +30,10 @@ This system is the main EAMT-AGI model. It is the system responsible for the tas
 - Analyzing
 - Feeling
 - Experiencing
+
 What this part won't be doing:
 - Access it's own program itself.
+
 To make all these claims possible, We need to change some core features of our current LLM transformers. Before that, Current LLM transformers work like this:
 - have two types of units, nodes and pathways
 - Nodes do various predifined calculations that include coefficients that can be changed.
@@ -41,11 +43,13 @@ To make all these claims possible, We need to change some core features of our c
 - We modify these coefficients or weights of all these nodes through a method called back propogation during training.
 - The Neural Network learns the correct way to do the calculations so as to get to the desired results.
 - AI ready
+
 The problems:
 - One node connects to all nodes, this means there is no way for the transformer to develop modules or specific blocks that process data independently to get a method of computation seperate from the rest of the transformer
 	- Fix: Introduce one-to-few type of connectivity. And give the backpropogation ability to change these connections. This fix can be introduced in current architectures, but will add more complications:
 		- More nodes will be needed for the lack of computation introduced by this connection standard. Number of pathways directly corelates to the number of calculations.
 		- Initial model can no longer be a blank slate. It has to be a software engineered to have some initial modules that can be altered later.
+		
 	Advantages:
 		- Give AI ability to cross reference its outputs.
 		- Training is essentially same but takes more computation because usual calculus will have to take path changes into account as well.
@@ -68,12 +72,14 @@ The problems:
 		- In our biological system, neurons have the ability to alter their delays, that is probably to improve interactions between information from two different points in time. Probably responsible for memory.
 		- With the integration of asynchronous hardware and software, backwiring and layer-skipping get a real purpose by allowing for ability to form inner loops (resting states, could be core for personality determination) and interaction of next inputs with previous inputs. which might allow for complex behavioural patterns.
 		- These artificial delays and their amounts can be key to forming truly inteligent beings that can naturally adapt and change their behaviours without having to edit any adjustable patterns over time, because those internal loops will be continuously editable with addition of inputs.
+
 Final Modifications:
 - Change of all-to-all connection scheme to one-to-few connection scheme, also known as sparse connectione scheme.
 - Addition of a Large number of Nodes to compensate for the lack of overall number of calculations due to sparse connection scheme, and to accomodate higher number of inputs.
 - Allowing for Backwiring and Layer-skipping.
 - Adding asynchrony in system by introducing adjustable artificial delays to each pathway.
 - Hardware change to a potential Asynchronous Array Processor from a classic GPU.
+
 These modifications are largely inspired by biology of Human Inteligence system and limitaions of current models.
 Similarities to Biology of Human inteligence:
 - 
