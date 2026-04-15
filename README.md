@@ -1,9 +1,7 @@
 # Embodied Asynchronous Multi-Tier AGI Architecture
-
 This is a new AI architecture that I developed to prove that the current AI architecture is doomed to fail at imitating human intelligence as we desire. This Repository states the exact model, technical requirements and the theories behind the conclusions of this thesis.
 
 ## Introduction
-
 The goal of this thesis is to create an AI model that is theoretically capable of imitating human intelligence in every aspect. This theory relies heavily on philosophical, biological, and Engineering grounds. The core result of this theory is the Embodied-Asynchronous-Multi-Tier-AGI-Architecture. The technical and theoretical limitations this model will face are also mentioned in this documentation, along with references to arguments that support the credibility of this architecture.
 
 ## Mortal Body
