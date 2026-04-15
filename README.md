@@ -59,4 +59,22 @@ The problems:
 	Advantages:
 		- Gives AI ability to cross reference with it's previous decisions and states.
 		- Allows AI to have more interactions among layers.
-		- 
+- Global Synchronization, the need for all nodes of a layer to be solved simultaneously, stops the AI from progressing until other inputs arrive. The time here is not the issue, it is the fact that synchronizing such large batches would mean that almost all of the cores get used during the processing, whenever it happens. This means any new input that tries to enter the model will either have to wait for this information to pass through or somehow squeeze in what little cores are left. This limits the max numbor of inputs it can process at once. In an Embodied architecture, this limitation means that the system wouldn't be able to process the multitude of input streams.
+	- Fix: This limitation is largely due to the current popular hardware, GPU, that works in batch processing and is ineffecient in small sized batches and singular calculations. But even changing the hardware wont resolve these two problems; core saturation and input stream incompetance. Thus, we introduce adjustable artificial delays to each pathway. Complications:
+		- This requires a completely new type of hardware that has a lot of cores but can also process inputs on demand rather than batch processing. Like somewhere between a CPU and GPU.
+		- Backpropogating will be rendered completely unusable because this model will now be using multiple inputs (both from many parts and in time) at the same time and the backpropogation will not be able to identify the impact of any node on any output.
+	Advantages:
+		- This will allow for staggering of each layer, basically being able to use a small number of cores to process a lot of nodes, completely solving both the issues.
+		- In our biological system, neurons have the ability to alter their delays, that is probably to improve interactions between information from two different points in time. Probably responsible for memory.
+		- With the integration of asynchronous hardware and software, backwiring and layer-skipping get a real purpose by allowing for ability to form inner loops (resting states, could be core for personality determination) and interaction of next inputs with previous inputs. which might allow for complex behavioural patterns.
+		- These artificial delays and their amounts can be key to forming truly inteligent beings that can naturally adapt and change their behaviours without having to edit any adjustable patterns over time, because those internal loops will be continuously editable with addition of inputs.
+Final Modifications:
+- Change of all-to-all connection scheme to one-to-few connection scheme, also known as sparse connectione scheme.
+- Addition of a Large number of Nodes to compensate for the lack of overall number of calculations due to sparse connection scheme, and to accomodate higher number of inputs.
+- Allowing for Backwiring and Layer-skipping.
+- Adding asynchrony in system by introducing adjustable artificial delays to each pathway.
+- Hardware change to a potential Asynchronous Array Processor from a classic GPU.
+These modifications are largely inspired by biology of Human Inteligence system and limitaions of current models.
+Similarities to Biology of Human inteligence:
+- 
+	
