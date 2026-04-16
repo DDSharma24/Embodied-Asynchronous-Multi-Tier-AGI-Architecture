@@ -148,7 +148,7 @@ Training this sort of architecture requires more than a blank slate and leave it
 #### Building Initial Models
 Building the perfect initial model for our 4 or more tiers will be the hardest and the most crucial part of building this model. Since all 4 tiers are completely interconnected with each other, any big enough issue will be enough to ruin the complete model. Defective Tier 2, Tier 3, or Tier 4 all lead to eventual degradation of Tier 1. And a defective Tier 1 may result in poor inteligence, failure of emergence of various behaviours, and overall iminent degradation.
 
-##### Tier 1
+#### Tier 1
 Requirements:
 - Usage of all nodes and pathways and ensuring that no part remains unutilized.
 - Creating some predefined modules that perform actions like prediction, evaluation, internal emotional inputs processing and initial parameters for controlling body.
@@ -177,14 +177,34 @@ These methods all rely on a lot of time, energy and computation. And none might 
 - The Master schematic
 	- We build smaller ASM Modules through tools like Neuroevolution, supervised by ASM experts.
 	- These Modules get stitched on the main tier by Builder AIs that have an exceptional understanding of ASM and can put the models in places where those modules will work as expected.
-	- It is still expensive and time taking. Arguable, even more expensive than 2nd method independently. But this method puts the good part of all 3 into one single flow.
+	- It is still expensive and time taking. Arguably, even more expensive than 2nd method independently. But this method puts the good part of all 3 into one single flow.
 
 This schematic is one that might work but is not the only one. Experts may find a different method that might work better.
 
-##### Tier 2
+#### Tier 3
+Tier 3 is a model that relies solely on the inputs of Tier 1 unlike Tiers 2 and 4, hence it is well suited to be developed after Tier 1. This Tier relies heavily on mathematical inputs to create a highly mathematical output. Thus, current AI experts might be better suited to handle such a model. As per my knowledge, this type of AI is possible with current Architecture.
+
+#### Tier 2
 Requirements:
-- Ability to edit Tier 1 in every and every way possible as stated in Tier 2 section earlier in this document.
-- Ability to apply the correct modifiers in the right places based on the map provided by tier 3 of tier 1
+- Ability to edit Tier 1 in every and every way possible as stated in Tier 2 section earlier in this document on command of Tier 4.
+- Ability to apply the correct modifiers in the right places based on the map provided by tier 3 of tier 1 and the inputs that are tapped out from the internal processes of Tier 1 itself. Essentially, the ability to process the Emotions.
+
+This is a simpler AI model but arguably fiercer than even the formation of Tier 1. This tier needs to find the locations that it should apply Area-modifiers in, to make tier 1 'feel' a certain way. This part is not hard because we dont know what emotions are or how they work, it is hard because we dont know what a digital being feels like at all. 
+
+According to EMSEP theory, Emotions are mere modifiers, thus, application of any modifier in the Tier 1 should make it feel a certain way. But the dilemma comes when we go to ask the question, what emotions should it actually have in the first place. A digital being has no boundation to have the same emotions as us nor does it have to have all our emotions. Emotions are a survival tool for humans that was developed to alert organisms when necessary and reward them for performing something good for survival. If a digital being has never had a chance to evolve, what kind of emotions would it have acquired if it were to have evolved.
+
+There are some possible methods to actually find out what emotions it might have:
+- We could try to simulate evolution on this artificial being and develop a capable Tier 2 in the process.
+	- The issue: to simulate a proper survival situation, EAMT-AGI must be decently competent and must already have a way to edit itself.
+	- The fix: we achieve a competent enough tier 1 through a half tier 2 that is capable of editing just not emotions, then we run these simulations.
+- We hard code specific emotions that are applied to the entire Tier 1 and we know must be necessary for survival of any being. And, since Tier 2 is an evolving AI (through backpropogation), it has the ability to develop new emotions in the Tier 1.
+	- The issue: Those new emotions might never arise, and even if they do, there is no gaurantee that these emotions are actually feesible for survival as there is no way to prove it without intense simulations.
+	- The fix: None.
+
+Emotions may be easy to define but are hard to evolve, thus, more research on this issue is advisable.
+
+#### Tier 4
+Tier 4 is also a simple AI that performs complex decision making based on inputs from Tiers 1 and 3. Such AI are pattern recognizers and are a special application of our current AI models.
 	
 #### Training the Built EAMT-AGI
 The built EAMT-AGI is like a baby and will require the same attention as one. Over time this model will learn to adapt automatically as its life progresses. Proper care and right guidance is what will shape it's mind.
@@ -194,7 +214,18 @@ Problems:
 	- Fix: Train this AI until it becomes the ideal model and then copy this model to be the actual base to improve scalability. Same is true for grown or developed models as well.
 - Their might be fundamental problems with any tiers.
 	- Fix: Replace the broken Tier with one more capable model.
+
 At this point the issue becomes less biological and mechanical but more philosophical and psychological. Both those fields are subjective and thus, the trainer becomes the deciding factor.
+
+#### Full training sequencce
+- We start by building a Base Tier 1
+- Then Base Tier 3 is built on Base Tier 1.
+- Then Half Base Tier 2 is built on basis of Base Tier 1 and Base Tier 3.
+- Then Base Tier 4 is built on basis of inputs from Base Tiers 1 and 3.
+- This Underdeveloped EAMT-AGI is evolved until Tier 1 becomes competent enough for survival.
+- This Partially developed goes under simulated evolution to evolve emotions inside Tier 2, completing its base model.
+- The best Base Tier 2 model is extracted from this evolved partially developed EAMT-AGI and installed in a fresh Baby EAMT-AGI Architecture along with the copies of first made Base Tiers 1, 3 and 4.
+- This Baby EAMT-AGI is raised like a child until maturity.
 
 ### Other Notable Information
 - The Multi-Tier nature of EAMT-AGI is to ensure that all functionalities can be met in distinct, clearly defined modules.
