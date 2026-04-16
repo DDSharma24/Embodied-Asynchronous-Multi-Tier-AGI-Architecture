@@ -1,5 +1,5 @@
 # Embodied Asynchronous Multi-Tier AGI Architecture
-This is a new AI architecture that I developed to prove that the current AI architecture is doomed to fail at imitating human intelligence as we desire. This Repository states the exact model, technical requirements and the theories behind the conclusions of this thesis.
+This is a new AI architecture that I developed to prove that the current AI architectures may never be able to imitate human intelligence as we desire. This Repository states the exact model, technical requirements and the theories behind the conclusions of this thesis.
 
 ## Introduction
 The goal of this thesis is to create an AI model that is theoretically capable of imitating human intelligence in every aspect. This theory relies heavily on philosophical, biological, and Engineering grounds. The core result of this theory is the Embodied-Asynchronous-Multi-Tier-AGI-Architecture. The technical and theoretical limitations this model will face are also mentioned in this documentation, along with references to arguments that support the credibility of this architecture.
@@ -83,6 +83,8 @@ Final Modifications:
 - Adding asynchrony in the system by introducing adjustable artificial delays to each pathway.
 - Hardware change to a potential Asynchronous Array Processor or an Event-Based Neuromorphic Processor from a classic GPU.
 
+I call this modified architecture the Asynchronous Sparse Mesh Architecture (ASM).
+
 These modifications are largely inspired by the biology of the human intelligence system and limitations of current models.
 Lastly, a multitude of outputs will be hardwired directly to the input of this tier. This will promote the evolution of thoughts, imagination, prediction (Karl Friston’s Free Energy Principle), self evaluation and many more traits of consciousness.
 
@@ -108,7 +110,10 @@ Tier 2 can be a simple Neural Network like the current models, as its job is to 
 Tier 3 is another AI program, but it’s job is to create a probabilistic map of Tier 1 that determines the impact of each part of the Neural Network on every output individually. This Program may be a simple Transformer as well, since its function is to analyse patterns and create a map.
 This map can later be used to determine ‘which part of Tier 1 needs to be edited to modify this output?’ and similar questions. Thus, this map will be the key to learning.
 
+The tier 3 may never be able to compute the exact node-wise map as Tier 1 is extremely chaotic in behaviour. Thus, to save computations, time and memory, Tier 3 may rely on topological, hierarchical or approximate probabilistic maps.
+
 Tier 3 may also use asynchrony to handle a large number of streaming inputs from all over tier 1.
+
 
 ### Tier 4
 Tier 4 is yet another AI program, but much simpler than both Tier 2 and Tier 3 as it only needs a few inputs, that being inputs from:
@@ -141,15 +146,59 @@ More possible tiers may be introduced to the architecture based on specific need
 Training this sort of architecture requires more than a blank slate and leave it running approach. Training such a complex model requires a very systematic approach, one that ensures a high probability of success. The following will be a small map to give a coder the direction for building and testing this architecture.
 
 #### Building Initial Models
-Building the perfect initial model for our 4 or more tiers will be the hardest and the most crucial part of building this model. 
+Building the perfect initial model for our 4 or more tiers will be the hardest and the most crucial part of building this model. Since all 4 tiers are completely interconnected with each other, any big enough issue will be enough to ruin the complete model. Defective Tier 2, Tier 3, or Tier 4 all lead to eventual degradation of Tier 1. And a defective Tier 1 may result in poor inteligence, failure of emergence of various behaviours, and overall iminent degradation.
 
 ##### Tier 1
+Requirements:
+- Usage of all nodes and pathways and ensuring that no part remains unutilized.
+- Creating some predefined modules that perform actions like prediction, evaluation, internal emotional inputs processing and initial parameters for controlling body.
+- Creating predefined modules that seperate the processing of auditory, visual, touch, body indicators, and all such inputs somewhere in the middle to allow for pre-compute and post-compute corelation among these inputs. This could give tier 1 additional processing capabilities.
+- And more such features that might be beneficial for the EAMT-AGI as a whole. These are to be decided upon careful consideration by experts who have experience with AI design for specific purposes.
 
+How can we make something that we were trying to accomplish by building the EAMT-AGI in the first place? A few solutions are listed below:
+- Simulating evolution
+	- The human mind and body are a product of billions of years of struggle and mutation. Imitating such inteligence requires one of three things; try to replicate every bit of it, try to build one from scratch and hope we are lucky, or take the same path that humans took in the first place.
+	- This evolution procedure will be similar to the approch used in neuroevolution. but with many more constraints, reward mechanisms and the ASM Architecture.
+	- Since EAMT-AGI is made especially to be embodied and Multi-tiered, we have two options to simulate it in this simulation:
+		- Simulate primitive versions of the other tiers as well. This is an even more taxing approch and complicates an already complicated matter further.
+		- We dont need to put in the other tiers, because tiers 2 to 4 rely on outputs of tier 1, some of Tier 1's internal modules or the entire Tier 1, this means that, their inputs can be specified after the base tier 1 is made.
+	- This method will take an immense amount of time and compution in the new hardware we talked about, essentially building a model that accomplishes the tasks we hoped for at the cost of time and energy.
+- Making AIs build AI
+	- Tier 1 is a big network that works based on seemingly random connections betwee all these nodes. So, this method will work like an experienced software developer figuring out how to build a world class game in a completely unknown programming language that is vastly different from any other programming language.
+	- Figuring out how to build smaller sections in this scheme is possible with mere Human intuition, the hard part is scaling it as our imagination and intuitions cannot scale to billions or trillions of nodes. But AI models are programs that specialize in pattern matching and it's applications. Meaning that if we train a few models on building some of these smaller managable ASM models that can be verified by humans, We can pass on the intuition to a digital being that can scale that intuition up indefinitely.
+	- This builder AI will get a completely blank model in it's testing phase, and will try to make an ASM model that can use all the streaming simulated inputs and give out meaningful outputs. This process will be supervised by a human tester.
+	- This method relies on the capabilities of the Builder AI to learn the ASM architecture effectively and it's ability to use that knowledge to translate that to Tier 1 base.
+	- This method is also computationally heavy but not as much as neuroevolution approach. It takes less time than neuroevolution too.
+- Assembling the model from smaller components
+	- As stated earlier, it is possible for us to create smaller modules from our intuition, this means that we can create a multitude of smaller ASM Models that we can patch together later on to create the Tier 1 Base.
+	- This method is not only tedious, hopeful and time-taking, but also very luck dependent as we never know if the data ever takes the path we wanted it to take. Humans also tend to make mistakes and assuming that no mistakes actually happen over billions of nodes is wishful thinking on another level. Overall, this idea is more foolish than clever.
 
+These methods all rely on a lot of time, energy and computation. And none might be suited to make the base we actually need. But, We could try to merge the 3 techniques together and build a strategy that can link the effectiveness and accuracy of neuroevolution, time-save due to using AIs to build the Base and the idea of modularity for better coordination.
+- The Master schematic
+	- We build smaller ASM Modules through tools like Neuroevolution, supervised by ASM experts.
+	- These Modules get stitched on the main tier by Builder AIs that have an exceptional understanding of ASM and can put the models in places where those modules will work as expected.
+	- It is still expensive and time taking. Arguable, even more expensive than 2nd method independently. But this method puts the good part of all 3 into one single flow.
+
+This schematic is one that might work but is not the only one. Experts may find a different method that might work better.
+
+##### Tier 2
+Requirements:
+- Ability to edit Tier 1 in every and every way possible as stated in Tier 2 section earlier in this document.
+- Ability to apply the correct modifiers in the right places based on the map provided by tier 3 of tier 1
+	
 #### Training the Built EAMT-AGI
+The built EAMT-AGI is like a baby and will require the same attention as one. Over time this model will learn to adapt automatically as its life progresses. Proper care and right guidance is what will shape it's mind.
+
+Problems:
+- The base might be more incompetant than an ideal baby model.
+	- Fix: Train this AI until it becomes the ideal model and then copy this model to be the actual base to improve scalability. Same is true for grown or developed models as well.
+- Their might be fundamental problems with any tiers.
+	- Fix: Replace the broken Tier with one more capable model.
+At this point the issue becomes less biological and mechanical but more philosophical and psychological. Both those fields are subjective and thus, the trainer becomes the deciding factor.
 
 ### Other Notable Information
 - The Multi-Tier nature of EAMT-AGI is to ensure that all functionalities can be met in distinct, clearly defined modules.
 - This system is entirely defined in a way so as to replicate the human brain on silicon in a way that is intuitive and feels less chaotic.
 - This architecture is built as the first model to bridge the gap between AI and Human Intelligence.
 - Each Tier is a computational behemoth and thus, they all require seperate hardware to run on. This includes; seperate chipsets and memory.
+- This architecture is meant to give direction to future research rather than immediate implementation. Although, small scale models are indeed testable on current hardware, but we cant test for the credibility of the theory until the right hardware arrives.
