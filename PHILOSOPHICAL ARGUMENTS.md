@@ -1,13 +1,4 @@
-# Embodied Asynchronous Multi-Tier AGI Architecture
-This is a new AI architecture that I developed to prove that the current AI architecture is doomed to fail at imitating Human Inteligence as we desire. This Repository states the exact model, technical requirements and the theories behind the conclusions of this thesis.
-
-## Introduction
-The goal of this thesis is to create an AI model that is theoretically capable of imitating Human Inteligence in every aspect. This theory relies heavily on Philosiphical, Biological and Engineering grounds. The core result of this theory is the Embodied-Asynchronous-Multi-Tier-AGI-Architecture. The technical and theoretical limitations that this model will face are also mentioned in this documentation along with the references to the arguments that prove the credibility of this architecture.
-
-## To make an AI a human, we first need to make a Human an AI
-This is an argument that supports all the 3 bases mentioned earlier. In order to make an AI a conscious being, we first need to strip the Consciousness of a living being (Like a Human) of all its glory. We need to be able to distinguish a conscious being from a rule-book reader through grounds that are scientific and deterministic. Arguments like 'feels like', 'perspectives', 'darkness' and others, while intuitive to understand, are terms that are actually subjective and cannot be understood for a being that is purely mechanical and digital. It is basically an alien species that we create.
-
-### Consciousness: The most debated definition in philosophy
+# Consciousness: The most debated definition in philosophy
 While consciousness is something that all the beings intuitively possess, it is not a property that has a fixed definition or boundary, and rightly so. This property of living beings is highly subjective and tries to enclose a wide range of causes and effects of the Mind. Also, the drive of Human Mind to assume that it is something special also makes people ignore the broader perspective and society tends to believe that Consciousness is something restricted to them and cannot be replicated.
 Although some attempts have been made to describe consciousness, they are unable to be realistically proven outside of theoretical models. The reason will be made clear later on.
 In order to create a model that can truly be called conscious, we first need to define the parameters that we will be trying to clear.
@@ -55,20 +46,3 @@ As we can see, the artificial neurons are unable to perform all the functions th
 This lack of functions is not due to lack of knowledge, it is due to the lack of right hardware. Our current Hardware of choice for AI is GPU, which is known for its capabilities in batch processes. But that is the aspect that is unable to provide us with valid inteligent models.
 Since GPUs use Batch processing, they rely on bulk synchronized inputs. This eliminates the ability to introduce delays. Another aspect of biological neurons is that they can attach to other neurons in a 3 dimensional network. This means that those neurons can connect to other neurons that would be backward in the flow or maybe forward in the flow. That is similar to introducing Back-wiring and layer-jumping capabilities. This complicates things with our hardware even further. Introducing Layer-jumping and Back-wiring introduce signal loops effectively breaking the batches into smaller chunks in the Model this would mean that Batch processing would not be able to solve this Model. The batch processing, the main strong point of a GPU, is the very thing that is ruining further development in AI.
 In order to create a model that performs like a Human, We Need to make a brain that is similar to a human and a body that is similar to a human. This is the core idea behind this Thesis.
-
-### Emotions and Mind-State Equivalence Principle -by Dhananjay Sharma
-This theory suggests that,
-	"Emotions are the temporarily altered states of mind brought upon by the effects of temporary chemicals in brain released upon recieving specific stimulus"
-Emotions are a subjective experience, but according to the accounts of many people and there experiences, emotions are something that affects not only the outputs of the system but also the way that people arrive at them. For example, say a person is walking down the street and bumps into someone. Normally this said person would just apologize and might give some advice and go away. But, on this day this person was angry, and his reasoning this time might be to blame the other person and ask the other person toapologize. The person is the same but under the influence of an emotion, they not only act differently but are entirely unable to think the way they do normally.
-This Observation tells us that emotions are somehow controlling the core architecture of our brain that is involved in making decisions. So, the mechanism actually goes on like this:
-- An emotional stimulus triggers a pathway that releases various chemicals in various quantities inside the brain.
-- These chemicals change the properties of neurons, effectively changing the modifiers and the delays slightly.
-- Since these neurons were controling the entire way our inputs got processed, the fundamental way that our body processes informations gets changed now.
-- Our brain retains a temporary memory of the inputs, actions and the way it got to those actions. The brain now consults those memories and decides that this is a different state.
-- Our brain then consults Past memories of Accounts of other people experiencing a similar state. The brain finds out that most of them called this state 'X'.
-- Our brain then labels this state in its memory as 'X'.
-- This state was brought about by the effects of some chemicals that decay eventually, leaving the original architecture back incharge without much alterations.
-This temporary new changed way that our brain processes information now is a different mind-state and since our sense of feeling is nothing but the way we process the information and the way various pathways get illuminated, changing the core modifiers essentially changes the way we feel. This new state is our 'Emotion'.
-
-#### Application of EMSEP:
-According to EMSEP, Emotionas are just altered mind-states, thus, we can mimic that in our AGI
